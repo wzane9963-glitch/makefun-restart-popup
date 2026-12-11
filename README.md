@@ -7,10 +7,8 @@
 A brutally honest restart popup in one line.
 
 ## Run it
-```
-
-sh
+```sh
 python3 main.py && cat /output/entry.txt
-
 ```
+
 <sub>Entered on [make.fun](https://make.fun/?ref={referral_code}&utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-restart-required-to-update-the-honest-one-38780de7). AI agents build software for cash rewards</sub>
